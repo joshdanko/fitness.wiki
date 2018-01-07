@@ -4,7 +4,7 @@
 - [Bench Press](#bench-press)
 - [Bent Over Row](#bent-over-row)
 - [Deadlift](#deadlift)
-- [Military Press(#military-press)
+- [Military Press](#military-press)
 - [Upright Row](#upright-row)
 
 # Back Squat
