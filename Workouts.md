@@ -15,3 +15,4 @@ Front Squat | Reverse Bench | Upright Rows | Dips
 Quads | Triceps  | Shoulders (Top) | Triceps
 Back (Upper) | Pectorals (Upper) | | Shoulders
  | | | | Chest
+
