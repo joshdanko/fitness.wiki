@@ -3,6 +3,7 @@
 - [Back Squat](#back-squat)
 - [Bench Press](#bench-press)
 - [Bent Over Row](#bent-over-row)
+- [Chin Up](#chin-up)
 - [Deadlift](#deadlift)
 - [Front Squat](#front-squat)
 - [Military Press](#military-press)
@@ -37,6 +38,11 @@
 - Deltoids
 - Traps
 
+# Chin Up
+## Muscles
+### Primary
+### Secondary
+
 # Deadlift
 ![](http://www.mystrengthtraining.com/wp-content/uploads/2016/02/deadlift-man.jpg)
 ## Muscles
@@ -49,7 +55,7 @@
 - Traps
 
 # Front Squat
-![]()
+![](http://cdn1.coachmag.co.uk/sites/coachmag/files/2016/09/front-squat.jpg)
 ## Muscles
 ### Primary
 - Quadriceps
