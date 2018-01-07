@@ -26,7 +26,7 @@
 ### Primary
 - Pectorals
 ### Secondary
-- Deltoids
+- Deltoids (Front)
 - Triceps
 
 # Bent Over Row
