@@ -4,7 +4,7 @@
 
 Back Squat | Bench Press | Deadlift | Chin Ups
 ---------- | ----------- | -------- | ----------
-Glutes | Pectorals | Back (Lower) | Biceps 
+Glutes | Pectorals (Major) | Back (Lower) | Biceps 
 Hamstring | Deltoids (Front) | Glutes | Lats
 Back (Lower) | Tricep | Hamstring |
 
