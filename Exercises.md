@@ -50,7 +50,7 @@
 ![](http://www.mystrengthtraining.com/wp-content/uploads/2016/02/deadlift-man.jpg)
 ## Muscles
 ### Primary
-- Back
+- Back (Lower)
 - Glutes
 - Hamstring
 ### Secondary
