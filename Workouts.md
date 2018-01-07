@@ -5,8 +5,8 @@
 Back Squat | Bench Press | Deadlift | Chin Ups
 ---------- | ----------- | -------- | ----------
 Glutes | Pectorals | Back (Lower) | Biceps 
-Hamstring | | Glutes | Lats
-Back (Lower) | | Hamstring |
+Hamstring | Deltoids (Front) | Glutes | Lats
+Back (Lower) | Tricep | Hamstring |
 
 ## Day B
 
