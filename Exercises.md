@@ -4,6 +4,7 @@
 - [Bench Press](#bench-press)
 - [Bent Over Row](#bent-over-row)
 - [Deadlift](#deadlift)
+- [Front Squat](#front-squat)
 - [Military Press](#military-press)
 - [Upright Row](#upright-row)
 
@@ -11,10 +12,11 @@
 ![](http://www.mystrengthtraining.com/wp-content/uploads/2016/02/back-squat.jpg)
 ## Muscles
 ### Primary
-- Quadriceps
-### Secondary
 - Glutes
-- Hamstrings
+- Hamstring
+- Back (Lower)
+### Secondary
+- Quadriceps
 - Addominals
 
 # Bench Press
@@ -45,6 +47,16 @@
 ### Secondary
 - Quadriceps
 - Traps
+
+# Front Squat
+![]()
+## Muscles
+### Primary
+- Quadriceps
+- Back (Upper)
+### Secondary
+- Hamstring
+- Glutes
 
 # Military Press
 ![](https://www.bodybuilding.com/fun/images/2015/how-to-overhead-press-a-beginners-guide-graphics-3.jpg)
