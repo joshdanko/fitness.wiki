@@ -1,0 +1,17 @@
+# Shane's Workout
+
+## Day A
+
+Back Squat | Bench Press | Deadlift | Chin Ups
+---------- | ----------- | -------- | ----------
+Glutes | Pectorals | Back (Lower) | Biceps 
+Hamstring | | Glutes | Lats
+Back (Lower) | | Hamstring |
+
+## Day B
+
+Front Squat | Reverse Bench | Upright Rows | Dips
+----------- | ------------- | ------------ | ----
+Quads | Triceps  | Shoulders (Top) | Triceps
+Back (Lower) | Pectorals (Upper) | | Shoulders
+ | | | | Chest
