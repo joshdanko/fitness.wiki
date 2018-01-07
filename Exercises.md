@@ -1,5 +1,3 @@
-# Exercises
-
 - [Back Squat](#back-squat)
 - [Bench Press](#bench-press)
 - [Bent Over Row](#bent-over-row)
