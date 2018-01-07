@@ -13,6 +13,6 @@ Back (Lower) | Tricep | Hamstring |
 Front Squat | Reverse Bench | Upright Rows | Dips
 ----------- | ------------- | ------------ | ----
 Quads | Triceps  | Shoulders (Top) | Triceps
-Back (Upper) | Pectorals (Upper) | | Shoulders
+Back (Upper) | Pectorals (Upper) | Back (Upper) | Shoulders
  | | | | Chest
 
