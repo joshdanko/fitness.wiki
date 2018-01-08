@@ -12,8 +12,13 @@ Building of new muscle proteins.  Think of a muscle as a wall. Each brick is a p
 - Distributing protein throughout the day increases MPS (not 1 giant meal)
 - Consuming protein 30-60min before training slows MPD
 
-# Action Plan
+# Important Notes
+- Training increases both MPD and MPS
+- If ```(MPS - MPD) > 0``` then you will build muscle
+- Small Increase in Insulin drastically decreases MPD
+- Distributing protein throughout day provides most optimal MPS
 
+# Action Plan
 Action | Reason
 -------|-------
 Train many muscle groups at least 2x a week | Full body training provides higher MPS than lower-body workout alone.
@@ -22,12 +27,6 @@ Train many muscle groups at least 2x a week | Full body training provides higher
 Protein for breakfast | Distributing protein throughout the day improves MPS.
 Protein after workout | Distributing protein throughout the day improves MPS. <br>*(Possibly highest synergy with protein intake is post workout, not proven though)*
 Protein before bed | Distributing protein throughout the day improves MPS.
-
-# Important Notes
-- Training increases both MPD and MPS
-- If ```(MPS - MPD) > 0``` then you will build muscle
-- Small Increase in Insulin drastically decreases MPD
-- Distributing protein throughout day provides most optimal MPS
 
 # Links for Referenced Info above
 - [Ultimate Guide to MPS](http://www.nutritiontactics.com/measure-muscle-protein-synthesis)
