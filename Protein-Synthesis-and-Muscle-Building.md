@@ -18,11 +18,16 @@ Action | Reason
 -------|-------
 Train many muscle groups at least 2x a week | Full body training provides higher MPS than lower-body workout alone.
 2min minimum rest between sets | Longer rests between sets increases overall MPS.
-20-40g protein per meal | Above 20g the benefit starts to fall of quickly.
+20-40g protein per meal | 20g is optimal amount.  Above 20g still positively affects MPS, but the benefit starts to fall of quickly.
 Protein for breakfast | Distributing protein throughout the day improves MPS.
 Protein after workout | Distributing protein throughout the day improves MPS. <br>*(Possibly highest synergy with protein intake is post workout, not proven though)*
 Protein before bed | Distributing protein throughout the day improves MPS.
 
+# Important Notes
+- Training increases both MPD and MPS
+- If ```(MPS - MPD) > 0``` then you will build muscle
+- Small Increase in Insulin drastically decreases MPD
+- Distributing protein throughout day provides most optimal MPS
 
 # Links for Referenced Info above
 - [Ultimate Guide to MPS](http://www.nutritiontactics.com/measure-muscle-protein-synthesis)
