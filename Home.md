@@ -1,1 +1,1 @@
-Welcome to the fitness wiki!
+### [Exercises](exercises)
