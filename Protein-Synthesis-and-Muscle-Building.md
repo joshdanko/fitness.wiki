@@ -13,10 +13,14 @@ Building of new muscle proteins.  Think of a muscle as a wall. Each brick is a p
 - Consuming protein 30-60min before training slows MPD
 
 # Important Notes
-- Training increases both MPD and MPS
 - If ```(MPS - MPD) > 0``` then you will build muscle
+- Training increases both MPD and MPS
 - Small Increase in Insulin drastically decreases MPD
+- Protein Increase results in:
+  - Increased Insulin resulting in decreased MPD
+  - Increased MPS
 - Distributing protein throughout day provides most optimal MPS
+- Resting longer between sets shown to improve MPS
 
 # Action Plan
 Action | Reason
