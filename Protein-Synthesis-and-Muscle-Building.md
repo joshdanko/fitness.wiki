@@ -1,5 +1,3 @@
-Nutrition plays a major role in the development of muscles.  Eating the right amount of protein, carbs and fats plays an important role in providing energy, stamina along with building muscle.
-
 # Muscle Protein Breakdown (MPD)
 The breakdown of cell proteins to be used for energy or other processes.  When you are in a state of fasting MPD is at it's greatest.
 - Insulin reduces MPD
@@ -11,11 +9,21 @@ The breakdown of cell proteins to be used for energy or other processes.  When y
 Building of new muscle proteins.  Think of a muscle as a wall. Each brick is a protein. Muscle protein synthesis is the addition of new bricks to the wall (from [Muscle Protein Synthesis](http://www.nutritiontactics.com/measure-muscle-protein-synthesis/#1_What_is_protein_synthesis)).  Training can 
 - Slowed down by MPD
 - Training boosts MPS
+- Distributing protein throughout the day increases MPS (not 1 giant meal)
+- Consuming protein 30-60min before training slows MPD
 
-## Pre-Workout Protein
-Consuming protein 30-60mins before working is shown to provide numerous benefits for MPS and slowing MPD.
-- Protein slows MPD
+# Action Plan
 
-## MPS Links
+Action | Reason
+-------|-------
+Train many muscle groups at least 2x a week | Full body training provides higher MPS than lower-body workout alone.
+2min minimum rest between sets | Longer rests between sets increases overall MPS.
+20-40g protein per meal | Above 20g the benefit starts to fall of quickly.
+Protein for breakfast | Distributing protein throughout the day improves MPS.
+Protein after workout | Distributing protein throughout the day improves MPS. <br>*(Possibly highest synergy with protein intake is post workout, not proven though)*
+Protein before bed | Distributing protein throughout the day improves MPS.
+
+
+# Links for Referenced Info above
 - [Ultimate Guide to MPS](http://www.nutritiontactics.com/measure-muscle-protein-synthesis)
 - [T-Nation MPS](https://www.t-nation.com/diet-fat-loss/maximize-protein-synthesis)
