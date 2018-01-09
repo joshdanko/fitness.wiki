@@ -36,3 +36,4 @@ Protein before bed | Distributing protein throughout the day improves MPS.
 - [Ultimate Guide to MPS](http://www.nutritiontactics.com/measure-muscle-protein-synthesis)
 - [T-Nation MPS](https://www.t-nation.com/diet-fat-loss/maximize-protein-synthesis)
 - [Exercise, Metabolism and Muscle Growth](https://www.ncbi.nlm.nih.gov/pubmed/11255140)
+- [Athlete Protein Intake (MPS)](https://www.strongerbyscience.com/athlete-protein-intake/)
